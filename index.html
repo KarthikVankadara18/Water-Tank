@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Tank Problem Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Water Tank Problem Solver</h1>
+
+    <div class="input-section">
+        <input id="inputBlocks" type="text" value="0,4,0,0,0,6,0,6,4,0">
+        <button onclick="calculateWater()">Calculate</button>
+    </div>
+
+    <h2 id="result">Total Water Trapped: 0 units</h2>
+
+    <div id="svgContainer"></div>
+
+    <div class="legend">
+        <div><span class="blockColor"></span> Block</div>
+        <div><span class="waterColor"></span> Water</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
